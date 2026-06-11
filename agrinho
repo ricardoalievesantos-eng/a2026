@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O Uso da Tecnologia e a Aplicação das Leis no Agro</title>
+    <style>
+        /* Configurações Globais e Rolagem Suave */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f7f5;
+        }
+
+        /* Área Interativa com Fundo Verde */
+        .topo-interativo {
+            background-color: #1e4428;
+            color: #ffffff;
+            padding: 50px 20px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+        }
+
+        .topo-interativo h1 {
+            font-size: 2.8rem;
+            margin-bottom: 30px;
+            line-height: 1.2;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .menu-navegacao {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .btn-nav {
+            background-color: #2c5e3b;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 30px;
+            font-weight: bold;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        .btn-nav:hover {
+            background-color: #ffffff;
+            color: #1e4428;
+            transform: translateY(-2px);
+        }
+
+        /* Conteúdo Principal */
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+
+        h2 {
+            color: #3b7a57;
+            font-size: 1.6rem;
+            margin-top: 35px;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 5px;
+            /* Compensação para a rolagem não cobrir o título */
+            scroll-margin-top: 30px; 
+        }
+
+        .banner-img {
+            width: 100%;
+            height: auto;
+            max-height: 400px;
+            object-fit: cover;
+            border-radius: 6px;
+            margin: 20px 0;
+            display: block;
+        }
+
+        p {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        ul {
+            margin-bottom: 20px;
+            padding-left: 20px;
+            font-size: 1.1rem;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .destaque {
+            font-weight: bold;
+            color: #2c5e3b;
+        }
+
+        /* Área de Rodapé e Contato */
+        footer {
+            background-color: #2c3e2f;
+            color: #edf2f7;
+            padding: 40px 20px;
+            margin-top: 60px;
+        }
+
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .footer-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            color: #9ae6b4;
+        }
+
+        .contatos-lista {
+            list-style: none;
+            padding: 0;
+            font-size: 1.1rem;
+        }
+
+        .contatos-lista li {
+            margin-bottom: 12px;
+        }
+
+        .contatos-lista a {
+            color: #ffffff;
+            text-decoration: none;
+            border-bottom: 1px dashed #9ae6b4;
+            transition: color 0.2s;
+        }
+
+        .contatos-lista a:hover {
+            color: #9ae6b4;
+        }
+
+        .direitos {
+            margin-top: 30px;
+            font-size: 0.9rem;
+            color: #a0aec0;
+            border-top: 1px solid #4a5568;
+            padding-top: 20px;
+        }
+
+        /* Responsividade para Celulares */
+        @media (max-width: 600px) {
+            .topo-interativo h1 {
+                font-size: 1.8rem;
+            }
+            .menu-navegacao {
+                flex-direction: column;
+                gap: 10px;
+            }
+            .btn-nav {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="topo-interativo">
+        <h1>O Uso da Tecnologia e a Aplicação das Leis no Agro</h1>
+        <nav class="menu-navegacao">
+            <a href="#tecnologias" class="btn-nav">Tecnologias no Campo</a>
+            <a href="#drone" class="btn-nav">O Drone Perfeito</a>
+            <a href="#leis" class="btn-nav">Leis e Regulamentação</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <img class="banner-img" src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1200&q=80" alt="Plantação verde sob o sol representando o agronegócio">
+
+        <h2 id="tecnologias">Tecnologias Modernas na Agronomia</h2>
+        <p>A agronomia contemporânea fundiu-se com a ciência da computação e a engenharia. Hoje, o manejo de lavouras conta com ferramentas de <span class="destaque">Agricultura de Precisão</span>, que utilizam sensores de solo para medir a umidade e nutrientes em tempo real, além de sistemas de piloto automático guiados por GPS em tratores e colheitadeiras, reduzindo o esmagamento de plantas e economizando combustível.</p>
+
+        <h2 id="drone">A Idealização do Drone Perfeito para o Campo</h2>
+        <p>No topo dessa pirâmide tecnológica estão as aeronaves remotamente pilotadas. O <strong>drone perfeito para o agro</strong> não seria apenas uma câmera voadora, mas sim uma plataforma multitarefa autônoma de alta performance, idealizada com as seguintes características:</p>
+        
+        <ul>
+            <li><strong>Sensores Multispectrais e Hiperspectrais:</strong> Capazes de enxergar além do olho humano, identificando o estresse hídrico, pragas ou falta de nutrientes antes mesmo que os sintomas apareçam visualmente na folha.</li>
+            <li><strong>Autonomia Prolongada e Energia Solar:</strong> Equipado com baterias de estado sólido ou células solares em suas asas, permitindo cobrir milhares de hectares em um único voo, sem interrupções frequentes para recarga.</li>
+            <li><strong>Inteligência Artificial de Borda (Edge AI):</strong> Processamento de dados integrado no próprio drone. Ele detecta a praga e, se equipado para pulverização, aplica a quantidade exata de defensivo apenas na planta doente, reduzindo o uso de químicos a quase zero.</li>
+            <li><strong>Resistência Climática Total:</strong> Capacidade de operar sob ventos fortes ou chuva leve, garantindo o monitoramento constante independente das condições do tempo.</li>
+        </ul>
+
+        <img class="banner-img" src="https://cdn.awsli.com.br/800x800/1183/1183988/produto/193047474/b6b7d5ae85.jpg" alt="Drone voando sobre uma plantação agrícola tecnológica">
+
+        <h2 id="leis">O Cenário Jurídico e Regulatório</h2>
+        <p>O agronegócio brasileiro vem passando por uma revolução silenciosa, impulsionada pela digitalização do campo. A introdução de drones, sensores IoT, inteligência artificial e maquinários autônomos transformou a antiga atividade agrícola em um setor de alta tecnologia, otimizando a produção e reduzindo o desperdício de recursos naturais.</p>
+
+        <p>No entanto, o avanço tecnológico caminha lado a lado com a necessidade de uma regulamentação jurídica eficiente. A aplicação das leis no agro tornou-se mais precisa graças a essas mesmas ferramentas. Softwares de georreferenciamento e imagens de satélite, por exemplo, são utilizados hoje tanto pelos produtores para garantir a conformidade com o <strong>Código Florestal</strong>, quanto pelos órgãos fiscalizadores para combater o desmatamento ilegal e monitorar áreas de preservação permanente (APPs).</p>
+
+        <img class="banner-img" src="https://img.freepik.com/fotos-premium/as-mulheres-estao-abrindo-um-documento-de-envelope-para-assinar-um-contrato-em-negocios_10967-4.jpg" alt="as-mulheres-estao-abrindo-um-documento-de-envelope-para-assinar-um-contrato-em-negocios_10967-4">
+
+        <p>Além da questão ambiental, a tecnologia reconfigurou as relações trabalhistas e os contratos agrários. A assinatura digital de contratos, o rastreamento da cadeia produtiva por <em>blockchain</em> e o cumprimento rigoroso das normas de segurança do trabalho no manejo de novos maquinários demonstram que o setor jurídico precisa estar em constante atualização para acompanhar a velocidade da inovação no campo.</p>
+
+        <p>Em suma, a fusão entre a tecnologia de ponta e o cumprimento estrito das leis garante a <strong>sustentabilidade</strong> e a <strong>segurança jurídica</strong> necessárias para que o agronegócio continue sendo o principal motor econômico do país, provando que a modernidade e a responsabilidade legal são perfeitamente complementares.</p>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <h3>Entre em Contato Conosco</h3>
+            <p>Tem dúvidas sobre o uso de tecnologia ou legislação no setor agrícola? Fale com nossa equipe de especialistas.</p>
+            <ul class="contatos-lista">
+                <li><strong>Telefone/WhatsApp:</strong> <a href="tel:+5511999999999">(11) 99999-9999</a></li>
+                <li><strong>E-mail:</strong> <a href="mailto:contato@agroti-leis.com.br">contato@agroti-leis.com.br</a></li>
+                <li><strong>Atendimento:</strong> Segunda a Sexta, das 08h às 18h</li>
+            </ul>
+            <div class="direitos">
+                <p>&copy; 2026 AgroTech & Leis Digital. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
